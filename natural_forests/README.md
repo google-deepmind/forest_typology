@@ -76,7 +76,7 @@ We align with the Food and Agriculture Organization (FAO) class definitions:
 
 ## Data access
 
-The dataset is openly available for research and non-commercial use.
+The dataset is openly available:
 
 *   **Google Earth Engine (GEE):**
 
